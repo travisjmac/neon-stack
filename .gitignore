@@ -1,0 +1,4 @@
+# Local OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
